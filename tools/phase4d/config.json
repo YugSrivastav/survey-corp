@@ -1,0 +1,31 @@
+{
+  "experiment_id": "phase4d-frozen-hybrid-v1",
+  "seed": 42,
+  "language": "en",
+  "max_gap_minutes": 45,
+  "max_gap_sensitivity": [20, 30, 45, 60],
+  "cache_max_entries": 256,
+  "cache_ttl_minutes": 180,
+  "policy": {
+    "diversion_minutes": 20,
+    "cooldown_minutes": 30,
+    "daily_cap": 4,
+    "followup_delay_seconds": 120,
+    "break_minutes": 90
+  },
+  "routing": {
+    "uncertainty_margin_threshold": 1.25,
+    "continuity_sim_low": 0.25,
+    "continuity_sim_high": 0.50,
+    "enable_subject_change_trigger": true,
+    "enable_disagreement_trigger": true,
+    "enable_proximity_trigger": true,
+    "proximity_minutes": 12,
+    "max_int8_duty_cycle_target": 0.30
+  },
+  "variants": ["H0", "H1", "H2", "H3", "H4", "I0", "I4", "L0", "L4", "H4-sim", "I4-sim"],
+  "posthoc_raw_cosine_threshold": 0.16,
+  "posthoc_threshold_source": "english-v1/train.jsonl ONLY (n=266; aligned mean=0.326, unrelated mean=0.077; never fit on browser-hard-v1)",
+  "frozen_weights_modified": false,
+  "model_downloads": false
+}

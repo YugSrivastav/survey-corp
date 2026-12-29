@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>SurveyCorp.Desktop</RootNamespace>
+    <AssemblyName>SurveyCorp</AssemblyName>
+    <Version>0.1.0</Version>
+    <Product>Survey Corp</Product>
+    <Description>Local-first personal activity tracker and Today report.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SurveyCorp.Core\SurveyCorp.Core.csproj" />
+  </ItemGroup>
+
+</Project>

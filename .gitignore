@@ -1,0 +1,35 @@
+# Build outputs & published self-contained binaries
+**/bin/
+**/obj/
+publish/
+*.exe
+*.dll
+*.pdb
+
+# Local SDKs, NuGet feeds, virtualenvs & model weights
+.tools/
+*.onnx
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# Local runtime databases & user settings
+*.db
+*.db-wal
+*.db-shm
+settings.json
+*.tmp
+
+# Python & Node caches
+__pycache__/
+*.pyc
+node_modules/
+
+# Snapshots & OS junk
+results/phase5ab/run01/baseline-snapshot/
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+*.log

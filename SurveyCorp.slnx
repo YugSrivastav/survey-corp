@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SurveyCorp.Core/SurveyCorp.Core.csproj" />
+    <Project Path="src/SurveyCorp.Desktop/SurveyCorp.Desktop.csproj" />
+    <Project Path="src/SurveyCorp.NativeHost/SurveyCorp.NativeHost.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SurveyCorp.Core.Tests/SurveyCorp.Core.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/SurveyCorp.Eval/SurveyCorp.Eval.csproj" />
+  </Folder>
+</Solution>

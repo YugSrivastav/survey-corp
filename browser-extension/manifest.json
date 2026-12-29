@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Survey Corp Context Bridge",
+  "version": "0.3.0",
+  "description": "Local-only active-tab context bridge (protocol v2) for Survey Corp. Focused window, approved sites only, no history, no incognito, opt-in narrow player events.",
+  "permissions": [
+    "tabs",
+    "nativeMessaging",
+    "storage",
+    "scripting"
+  ],
+  "optional_host_permissions": [
+    "https://*.youtube.com/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Survey Corp Context Bridge"
+  }
+}
